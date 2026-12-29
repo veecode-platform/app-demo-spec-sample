@@ -36,7 +36,7 @@ contents: "openapi: 3.0.0
 
   servers:
 
-  \  - url: https://rest.apr.vee.codes/app-demo-spec-sample
+  \  - url: https://rest.example.com/app-demo-spec-sample
   
   tags:
 
